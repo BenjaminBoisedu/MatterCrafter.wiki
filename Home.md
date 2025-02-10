@@ -1,6 +1,6 @@
 # Welcome to the MatterCrafter wiki!
 
-**## Devenez scientifique**
+## **Devenez scientifique**
 
 Matter Crafter est un jeu de simulation en réalité virtuelle où la recherche est au centre de son gameplay.
 
